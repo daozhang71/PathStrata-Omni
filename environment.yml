@@ -1,0 +1,15 @@
+name: pathstrata-omni
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - scipy>=1.11
+  - pillow>=10.0
+  - tifffile>=2023.9.26
+  - pip
+  - pip:
+      - torch>=2.2.0
+      - timm>=1.0.9
+      - huggingface_hub>=0.23.0
