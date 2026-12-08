@@ -1,24 +1,25 @@
 {
-  "schema": "pathstrata-omni-weights-manifest/v3.0",
-  "model_name": "PathStrata-Omni",
+  "model": "PathStrata-Omni",
   "version": "3.0.0",
-  "backbone": "paige-ai/Virchow2 (frozen tile encoder)",
-  "total_head_bytes": 1423398,
+  "total_bytes": 2792810,
+  "total_mib": 2.6634,
+  "layerABCD_heads_bytes": 1559186,
   "checkpoints": {
     "omni-layerAB-heads.npz": {
       "bytes": 740354,
-      "sha256": "ff72e9badfb09ad48f3dc3c9d9ef8ec6819a436843641cdf1e526df659d45c23",
-      "description": "Layer A & B single-nucleus, multiplexed IF, IHC and CyCIF projection heads"
+      "sha256": "ff72e9badfb09ad48f3dc3c9d9ef8ec6819a436843641cdf1e526df659d45c23"
     },
     "omni-layerC-heads.npz": {
       "bytes": 272397,
-      "sha256": "688e4d7c94f0b981805333d9675f09266ee04f591faab88c7dc79489596226a1",
-      "description": "Layer C 20-organ spatial transcriptomics regional ridge heads"
+      "sha256": "688e4d7c94f0b981805333d9675f09266ee04f591faab88c7dc79489596226a1"
     },
     "pathstrata-omni-v3-heads.npz": {
-      "bytes": 410647,
-      "sha256": "0a0639bbd710886d23f5755c81eb9b4f5243706540635b33d3c175ac875135f3",
-      "description": "Layer D 686-target cross-modal multi-omics distiller, 11-regimen response and 32-cancer survival MIL heads"
+      "bytes": 546435,
+      "sha256": "f8c053a5957b153d6c1e1f820064eeda6720d65d4bef5c1b2e2417ad9baf6b4d"
+    },
+    "wsi-window-encoder-heads.npz": {
+      "bytes": 1233624,
+      "sha256": "635c3777e6e36817cc3acc0644342b1911b7d406942d4eb7b8842cb5b1aedbb0"
     }
   }
 }
