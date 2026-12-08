@@ -2,10 +2,6 @@
 
 **Anatomy-resolved routine histology generalizes multi-omic, therapy and survival prediction across diverse populations**
 
-Shaoqiu Chen, Hao Chi, Hua Yang, Yongmiao Wang, Li Ma, Youping Deng  
-Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa  
-Correspondence: `shaoqiu@hawaii.edu`, `dengy@hawaii.edu`
-
 ---
 
 ## Overview
